@@ -1,7 +1,8 @@
 # THE WORLD TODAY — Saturday 28 November 2026
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-2b6cb0)](https://make.fun/bounty/news-image-20261128)
-[![competition](https://img.shields.io/badge/competition-news--image--20261128-38a169)](https://make.fun/bounty/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/kawaka9099-hash/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/kawaka9099-hash/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A code-drawn newspaper front page summing up the world's news of
 **Saturday 28 November 2026**, built for the
